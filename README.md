@@ -25,11 +25,6 @@ This project demonstrates real-world concepts like **frontend development, PDF p
 
 ---
 
-## 💻 Project Code
-![Code](screenshots/code.png)
-
----
-
 # ✨ Core Features
 
 ### 📄 PDF Features
