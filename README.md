@@ -77,5 +77,5 @@ This project demonstrates real-world concepts like **frontend development, PDF p
 
 ### 1️⃣ Clone the repository
 ```bash
-git clone https://github.com/your-username/pdfmaster.git
+git clone https://github.com/RakshaDO/pdfmaster.git
 cd pdfmaster
