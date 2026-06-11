@@ -1,76 +1,66 @@
-# 📄 PDFCraft - Professional PDF Merger & Splitter
+PDFCraft - Professional PDF Merger & Splitter
+🚀 Project Overview
 
-🚀 **PDFCraft** is a modern web application designed to help users easily **merge and split PDF files** directly in the browser.  
+PDFCraft is a modern and user-friendly web application designed to simplify PDF management tasks. It enables users to merge multiple PDF files into a single document and split PDF files into separate pages directly within the browser. The application focuses on speed, security, and ease of use, eliminating the need for external software or server-side processing.
 
-This project demonstrates real-world concepts like **frontend development, PDF processing, responsive UI design, and browser-based file handling**.
+Built using modern web technologies, PDFCraft delivers a seamless experience through an intuitive interface, responsive design, and efficient file handling capabilities.
 
----
+✨ Key Features
+📄 PDF Management
+Merge multiple PDF files into one document
+Split PDF files into individual pages or sections
+Fast and efficient PDF processing
+Secure client-side file handling
+Simple drag-and-drop file upload support
+No data sent to external servers
+🎨 User Interface
+Modern and visually appealing design
+Fully responsive layout for all devices
+Smooth animations and interactive elements
+Clean and intuitive navigation
+Professional glassmorphism-inspired UI
+Enhanced user experience with minimal learning curve
+⚡ Performance Features
+Browser-based processing for instant results
+Lightweight and optimized architecture
+No software installation required
+Quick file operations with minimal loading time
+Cross-platform compatibility
+🛠️ Technologies Used
+Frontend Development
+HTML5
+CSS3
+JavaScript (ES6+)
+Bootstrap
+Development Tools
+Visual Studio Code
+GitHub
+Git Version Control
+💡 Skills Demonstrated
+Frontend Web Development
+Responsive Web Design
+JavaScript Programming
+Browser-Based File Processing
+User Interface Design
+User Experience Optimization
+DOM Manipulation
+Event Handling
+File Management Techniques
+Problem Solving and Debugging
+📚 Learning Outcomes
 
-# 🖼️ Application Preview
+The development of PDFCraft provided valuable hands-on experience in creating real-world web applications. This project strengthened skills in frontend development, browser-based file handling, responsive design implementation, and user-centered interface development. It also enhanced understanding of modern web application architecture, performance optimization, and secure client-side processing techniques.
 
----
+🎯 Project Highlights
 
-## 🏠 Home Page
-![Home](screenshots/home.png)
+✔ Professional PDF utility application
+✔ Real-time browser-based PDF processing
+✔ Secure and privacy-focused design
+✔ Modern responsive user interface
+✔ Cross-device compatibility
+✔ Practical implementation of JavaScript file handling
+✔ Industry-relevant web development concepts
 
----
+🔗 GitHub Repository
 
-## 📎 Merge PDF
-![Merge](screenshots/merge.png)
-
----
-
-## ✂️ Split PDF
-![Split](screenshots/split.png)
-
----
-
-# ✨ Core Features
-
-### 📄 PDF Features
-- 📎 Merge multiple PDF files  
-- ✂️ Split PDF pages  
-- ⚡ Fast browser-based processing  
-- 🔒 Secure local file handling  
-- 📂 Easy file upload support  
-
----
-
-### 🎨 UI Features
-- 🌙 Modern responsive design  
-- ✨ Smooth animations  
-- 🎯 Clean navigation bar  
-- 📱 Mobile-friendly layout  
-- 🎨 Attractive glassmorphism UI  
-
----
-
-# 🔗 Functional Features
-
-- Browser-based PDF processing  
-- Instant file operations  
-- No server upload required  
-- Lightweight and fast performance  
-
----
-
-# 🧩 Technology Stack
-
-### 💻 Frontend
-- HTML  
-- CSS  
-- JavaScript  
-- Bootstrap  
-
-### ⚙️ Tools & Deployment
-- GitHub  
-- VS Code  
-
----
-
-# ⚙️ Installation & Setup
-
-### 1️⃣ Clone the repository
-```bash
-git clone https://github.com/RakshaDO/pdfmaster.git
-cd pdfmaster
+https://github.com/RakshaDO/pdfmaster
